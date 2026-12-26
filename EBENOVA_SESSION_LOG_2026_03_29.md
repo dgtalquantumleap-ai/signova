@@ -68,7 +68,7 @@
       "command": "npx",
       "args": ["-y", "ebenova-legal-docs-mcp"],
       "env": {
-        "EBENOVA_API_KEY": "sk_live_9d23da78d0a2c029a17ab1d4c6051969427f96f29a4f782e"
+        "EBENOVA_API_KEY": "YOUR_EBENOVA_API_KEY"
       }
     }
   }
